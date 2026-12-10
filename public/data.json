@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:25:55.266Z",
+  "updatedAt": "2026-12-10T22:26:29.692Z",
   "gameModes": [
     "Rocket Mace",
     "Spear Mace",
@@ -37,7 +37,7 @@
     {
       "minecraftUsername": "A10_THUNDERB0LT2",
       "tiers": {
-        "Mace": "HT2"
+        "Mace": "HT3"
       },
       "peakTiers": {
         "Mace": "HT2"
@@ -67,7 +67,7 @@
       {
         "minecraftUsername": "A10_THUNDERB0LT2",
         "tiers": {
-          "Mace": "HT2"
+          "Mace": "HT3"
         },
         "peakTiers": {
           "Mace": "HT2"
