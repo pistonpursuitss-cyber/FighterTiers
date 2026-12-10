@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:26:29.692Z",
+  "updatedAt": "2026-12-10T22:27:00.323Z",
   "gameModes": [
     "Rocket Mace",
     "Spear Mace",
@@ -37,13 +37,15 @@
     {
       "minecraftUsername": "A10_THUNDERB0LT2",
       "tiers": {
-        "Mace": "HT3"
+        "Mace": "HT3",
+        "Rocket Mace": "HT2"
       },
       "peakTiers": {
-        "Mace": "HT2"
+        "Mace": "HT2",
+        "Rocket Mace": "HT2"
       },
-      "points": 30,
-      "title": "Combat Cadet"
+      "points": 60,
+      "title": "Combat Specialist"
     },
     {
       "minecraftUsername": "F15_EAGL3",
@@ -54,7 +56,21 @@
     }
   ],
   "modeRankings": {
-    "Rocket Mace": [],
+    "Rocket Mace": [
+      {
+        "minecraftUsername": "A10_THUNDERB0LT2",
+        "tiers": {
+          "Mace": "HT3",
+          "Rocket Mace": "HT2"
+        },
+        "peakTiers": {
+          "Mace": "HT2",
+          "Rocket Mace": "HT2"
+        },
+        "points": 60,
+        "title": "Combat Specialist"
+      }
+    ],
     "Spear Mace": [],
     "Diamond Pot": [],
     "Netherite Pot": [],
@@ -67,13 +83,15 @@
       {
         "minecraftUsername": "A10_THUNDERB0LT2",
         "tiers": {
-          "Mace": "HT3"
+          "Mace": "HT3",
+          "Rocket Mace": "HT2"
         },
         "peakTiers": {
-          "Mace": "HT2"
+          "Mace": "HT2",
+          "Rocket Mace": "HT2"
         },
-        "points": 30,
-        "title": "Combat Cadet"
+        "points": 60,
+        "title": "Combat Specialist"
       }
     ]
   },
