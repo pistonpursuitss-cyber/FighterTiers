@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:16:07.687Z",
+  "updatedAt": "2026-12-10T22:25:55.266Z",
   "gameModes": [
     "Rocket Mace",
     "Spear Mace",
@@ -37,13 +37,13 @@
     {
       "minecraftUsername": "A10_THUNDERB0LT2",
       "tiers": {
-        "Mace": "HT3"
+        "Mace": "HT2"
       },
       "peakTiers": {
-        "Mace": "HT3"
+        "Mace": "HT2"
       },
-      "points": 10,
-      "title": "Combat Novice"
+      "points": 30,
+      "title": "Combat Cadet"
     },
     {
       "minecraftUsername": "F15_EAGL3",
@@ -67,13 +67,13 @@
       {
         "minecraftUsername": "A10_THUNDERB0LT2",
         "tiers": {
-          "Mace": "HT3"
+          "Mace": "HT2"
         },
         "peakTiers": {
-          "Mace": "HT3"
+          "Mace": "HT2"
         },
-        "points": 10,
-        "title": "Combat Novice"
+        "points": 30,
+        "title": "Combat Cadet"
       }
     ]
   },
